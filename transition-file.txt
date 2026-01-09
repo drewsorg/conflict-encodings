@@ -1,1 +1,2 @@
-Original UTF-8 content: café ☕
+Original UTF-8 content: CAFE ☕
+Modified line in branch1
