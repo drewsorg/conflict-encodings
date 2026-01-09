@@ -1,0 +1,3 @@
+Header
+Content with UTF-8: café ✨
+Footer
