@@ -1,0 +1,3 @@
+Header line
+Latin-1 chars: café
+Footer line
