@@ -1,0 +1,3 @@
+Valid UTF-8 start
+Invalid bytes: ÿþ«Í
+End line
