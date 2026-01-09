@@ -1,0 +1,3 @@
+Header line
+UTF-8 chars: café ✨ 🚀
+Footer line
