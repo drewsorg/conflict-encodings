@@ -1,0 +1,3 @@
+Line 1: UTF-8 content ✨
+Line 2: café résumé
+Line 3: Common
