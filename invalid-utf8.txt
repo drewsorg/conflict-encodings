@@ -1,0 +1,3 @@
+Valid UTF-8 start
+Valid UTF-8: café résumé ✨
+End line
