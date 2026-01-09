@@ -1,1 +1,2 @@
-Original UTF-8 content: café ☕
+Original content caf�
+Modified line in branch2 with más UTF-8
