@@ -1,0 +1,3 @@
+Initial UTF-8 content: café ✨
+Line 2
+Line 3
